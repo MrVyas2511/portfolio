@@ -1,38 +1,46 @@
-.App {
-  text-align: center;
+.App{
+  background-color: rgb(25, 25, 25);
+  height: 100%;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.sidetext{
+  width: 40px;
+    position: fixed;
+    bottom: 0px;
+    left: 40px;
+    right: auto;
+    z-index: 10;
+    color: #ffff;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.profiles{
+  list-style: none;
+  padding: 5px;
+}
+.profiles li{
+  margin: 20px 0px;
+
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.profiles li svg{
+  transition: 0.5s;
+  fill: gray;
+}
+.profiles li svg:hover{
+  fill: #fff;
+    width: 35px;
+    height: 35px;
+    
+}
+.profiles::after{
+  content: "";
+  display: block;
+  width: 1px;
+  height: 90px;
+  margin: 0px auto;
+  background-color: #fff;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.sections{
+  margin: 0px 200px;
 }

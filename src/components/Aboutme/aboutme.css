@@ -1,0 +1,16 @@
+.about_section{
+
+}
+
+.about-img{
+    box-shadow: 0 10px 30px -15px #fff;
+}
+.about-img::before{
+    content: "";
+    display: block;
+    position: absolute;
+    width: 250px;
+    
+    border-radius: 20px;
+
+}
