@@ -26,7 +26,6 @@ function App() {
 
   return (
     <>
-      {" "}
       {flag && <ScreenLoader></ScreenLoader>}
       {!flag && (
         <BrowserRouter>

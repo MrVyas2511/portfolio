@@ -15,10 +15,10 @@ function DsaPage() {
     <div className="dsa-profile-page-section">
       {flag && <Loader></Loader>}
       {!flag && (
-        <>
-          {" "}
-          <Dsaprofile></Dsaprofile> <GetInTouch></GetInTouch>{" "}
-        </>
+        <div>
+          <Dsaprofile></Dsaprofile>
+          <GetInTouch></GetInTouch>
+        </div>
       )}
     </div>
   );
