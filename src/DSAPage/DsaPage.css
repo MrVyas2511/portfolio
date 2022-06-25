@@ -1,0 +1,17 @@
+
+
+.dsa-profile-section{
+    color: gray;
+    margin: 100px 100px;
+}
+.dsa-profile-section a{
+    text-decoration: none;
+    color: blue;
+}
+.dsa-profile-section span{
+    color: white;
+}
+.profile-part{
+    padding-left: 10%;
+    margin: 50px 0px;
+}

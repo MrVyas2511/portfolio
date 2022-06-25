@@ -29,7 +29,9 @@
 }
 .intro-profiles svg{
     transition: 0.5;
+    cursor: pointer;
 }
 .intro-profiles svg:hover{
     fill: white;
+    
 }

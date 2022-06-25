@@ -33,7 +33,7 @@ function Navbar(props) {
         sx={{
           fontColor: "#fff",
         }}>
-        MUI
+        MyPortfolio();
       </Typography>
 
       <List>
@@ -71,7 +71,7 @@ function Navbar(props) {
               display: { xs: "none", sm: "block" },
               color: "#fff",
             }}>
-            MUI
+            MyPortfolio();
           </Typography>
           <Box sx={{ display: { xs: "none", sm: "block" } }}>
             {navItems.map((item) => (

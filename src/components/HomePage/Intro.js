@@ -10,8 +10,8 @@ function Intro() {
       <Typography component="h1" variant="h3" sx={{ fontSize: "48px" }}>
         Divyesh Vyas
       </Typography>
-      <Typography component="h1" sx={{ fontSize: "18px" }}>
-        Web Developer & CP Enthusiasts
+      <Typography component="h1" sx={{ fontSize: "18px", color: "gray" }}>
+        <i>Web Developer & CP Enthusiasts</i>
       </Typography>
       <Button
         variant="contained"
