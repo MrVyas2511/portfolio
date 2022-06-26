@@ -14,7 +14,7 @@ function Card2(props) {
           {props.name2}
           <br></br>
           <br></br>
-          {props.emoji}
+          <Typography variant="h3">{props.emoji}</Typography>
         </Typography>
       </div>
     </div>

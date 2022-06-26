@@ -17,8 +17,6 @@ function Card() {
     <Tilt>
       <Box
         sx={{
-          innerWidth: "500px",
-          innerHeight: "500px",
           backgroundColor: "rgb(35, 35, 35)",
         }}
         className="card">

@@ -1,11 +1,11 @@
 .homepage{
-    background-image: url(./Triangle.svg);
-    
-    height: 100%;
+    background-image: url(./Triangle.svg);  
+    /* height: 100%; */
+    background-size: 50%;
     background-repeat: no-repeat;
-    background-position: right;
+    background-position-x: right;
+    background-position-y: top;
 }
-
 
 /* Card */
 .card{
@@ -14,24 +14,24 @@
     background-color: rgba(35, 35, 35, 1);
     border-radius: 12px;
     border: 1px solid rgba(255, 255, 255, 0.125);
-    padding: 50px;
+    padding: 10%;
 }
 
 .intro-section{
-    margin: 100px;
+    margin: 20% 10%;
 }
 
 .intro-profiles{
     display: flex;
     fill:#1976d2;
     column-gap: 10px;
-    
 }
+
 .intro-profiles svg{
     transition: 0.5;
     cursor: pointer;
 }
+
 .intro-profiles svg:hover{
     fill: white;
-    
 }

@@ -13,7 +13,7 @@ function ScreenLoader() {
         <Typography variant="h4" sx={{ color: "white", marginBottom: "100px" }}>
           Loading...
         </Typography>
-        <div class="loader">
+        <div className="loader">
           <span>&#123; </span>...<span> &#125;</span>
         </div>
       </div>

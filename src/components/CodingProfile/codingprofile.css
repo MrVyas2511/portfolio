@@ -10,8 +10,8 @@ ol {
     margin: 0px 40px;
 }
 .window {
-	width: 700px;
-	height: 500px;
+	width: 60%;
+	height: 50%;
 	margin: auto;
 	background-color: #000;
 	box-shadow: 0 0 25px -7px #000;

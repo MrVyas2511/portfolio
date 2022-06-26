@@ -12,13 +12,13 @@ function HomePage() {
         sx={{
           width: "80%",
           margin: "auto",
-
-          height: "90vh",
+          minHeight: "90vh",
         }}
         spacing={2}>
         <Grid
           item
-          xs={8}
+          sm={12}
+          md={8}
           sx={{
             display: "flex",
             flexDirection: "column",
@@ -30,7 +30,8 @@ function HomePage() {
         </Grid>
         <Grid
           item
-          xs={4}
+          sm={12}
+          md={4}
           sx={{
             display: "flex",
             flexDirection: "column",

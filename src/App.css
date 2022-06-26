@@ -3,16 +3,6 @@
   height: 100%;
 }
 
-.sidetext{
-  width: 40px;
-    position: fixed;
-    bottom: 0px;
-    left: 40px;
-    right: auto;
-    z-index: 10;
-    color: #ffff;
-}
-
 .profiles{
   list-style: none;
   padding: 5px;
@@ -42,5 +32,8 @@
 }
 
 .sections{
-  margin: 0px 200px;
+  margin: 0px 15%;
+}
+@media only screen and (max-width: 700px) {
+ 
 }

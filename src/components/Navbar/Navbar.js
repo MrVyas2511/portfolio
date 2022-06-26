@@ -14,7 +14,7 @@ import Typography from "@mui/material/Typography";
 import Button from "@mui/material/Button";
 import "./Navbar.css";
 import { height } from "@mui/system";
-
+import { Link } from "react-router-dom";
 const drawerWidth = 240;
 const navItems = ["Home", "About Me", "Contact"];
 
@@ -60,7 +60,7 @@ function Navbar(props) {
             aria-label="open drawer"
             edge="start"
             onClick={handleDrawerToggle}
-            sx={{ mr: 2, display: { sm: "none" } }}>
+            sx={{ mr: 2, display: { sm: "none" }, color: "white" }}>
             <MenuIcon />
           </IconButton>
           <Typography
@@ -68,10 +68,13 @@ function Navbar(props) {
             component="div"
             sx={{
               flexGrow: 1,
-              display: { xs: "none", sm: "block" },
+              display: { sm: "block" },
               color: "#fff",
             }}>
-            MyPortfolio();
+            <Link to="./" style={{ textDecoration: "none", color: "white" }}>
+              {" "}
+              MyPortfolio();
+            </Link>
           </Typography>
           <Box sx={{ display: { xs: "none", sm: "block" } }}>
             {navItems.map((item) => (
@@ -97,6 +100,7 @@ function Navbar(props) {
               boxSizing: "border-box",
               width: drawerWidth,
             },
+            background: "black",
           }}>
           {drawer}
         </Drawer>

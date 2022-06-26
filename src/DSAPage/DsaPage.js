@@ -8,7 +8,6 @@ function DsaPage() {
 
   setTimeout(() => {
     setflag(false);
-    console.log(flag);
   }, 3000);
 
   return (

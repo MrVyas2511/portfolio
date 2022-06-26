@@ -1,0 +1,46 @@
+
+.sidetext-up{
+    width: 40px;
+      position: fixed;
+      bottom: 0px;
+      left: 40px;
+      right: auto;
+      z-index: 10;
+      color: #ffff;
+      transition: 2s;
+  
+  }
+  
+  
+  .sidetext{
+    width: 40px;
+    position: fixed;
+    bottom:-47%;
+    left: 40px;
+    right: auto;
+    z-index: 10;
+    transition: 2s;
+  
+    color: #ffff;
+  }
+  @media only screen and (max-width: 700px) {
+    .sidetext-up{
+      left: 10px;
+      bottom: -46%;
+      transition: 2s;
+    }
+    .sidetext{
+      width: 40px;
+      position: fixed;
+      bottom: 0px;
+      left: 10px;
+      right: auto;
+      z-index: 10;
+      color: #ffff;
+      transition: 2s;
+    }
+    .toggleBtn{
+      display: block;
+    }
+  }
+  
