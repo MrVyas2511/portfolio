@@ -15,7 +15,6 @@ function Education() {
   return (
     <div style={{ color: "white" }}>
       <AnimationOnScroll animateIn="animate__fadeIn" animatePreScroll>
-        {" "}
         <Typography
           variant="h4"
           component="div"
@@ -27,9 +26,8 @@ function Education() {
           Education
         </Typography>
       </AnimationOnScroll>
-
-      <div sx={{ position: "relative", left: "-20%" }}>
-        <Timeline>
+      <React.Fragment>
+        <Timeline position="right" sx={{ position: "relative", left: "-20%" }}>
           <TimelineItem>
             <TimelineOppositeContent>2019-2023</TimelineOppositeContent>
             <TimelineSeparator>
@@ -38,7 +36,7 @@ function Education() {
             </TimelineSeparator>
             <TimelineContent sx={{ marginBottom: "50px" }}>
               <AnimationOnScroll animateIn="animate__fadeIn" animatePreScroll>
-                <div>
+                <div className="edu-content">
                   <Typography variant="h6">
                     Computer Engineering ( B.E. )
                   </Typography>
@@ -46,7 +44,7 @@ function Education() {
                     variant="p"
                     component="div"
                     sx={{ fontSize: "16px", color: "gray" }}>
-                    Government Engineering College,Gandhinagar
+                    Government Engineering College, Gandhinagar
                   </Typography>
                   <Typography
                     variant="p"
@@ -71,7 +69,7 @@ function Education() {
             </TimelineSeparator>
             <TimelineContent sx={{ marginBottom: "50px" }}>
               <AnimationOnScroll animateIn="animate__fadeIn" animatePreScroll>
-                <div>
+                <div className="edu-content">
                   <Typography variant="h6">12th Science </Typography>
                   <Typography
                     variant="p"
@@ -101,7 +99,7 @@ function Education() {
             </TimelineSeparator>
             <TimelineContent>
               <AnimationOnScroll animateIn="animate__fadeIn" animatePreScroll>
-                <div>
+                <div className="edu-content">
                   <Typography variant="h6">10th General</Typography>
                   <Typography
                     variant="p"
@@ -124,7 +122,7 @@ function Education() {
             </TimelineContent>
           </TimelineItem>
         </Timeline>
-      </div>
+      </React.Fragment>
     </div>
   );
 }

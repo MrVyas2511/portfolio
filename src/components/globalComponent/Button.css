@@ -113,6 +113,8 @@ button {
   padding: 1em 2em;
 }
 
+
+
 h1 {
   font-weight: 400;
 }
@@ -120,4 +122,12 @@ h1 {
 code {
   color: #e4cb58;
   font: inherit;
+}
+@media only screen and (max-width: 700px) {
+  .btn-name{
+    display: none;
+  }
+  .raise{
+    padding: 1em;
+  }
 }

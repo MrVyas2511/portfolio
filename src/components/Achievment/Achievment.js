@@ -18,15 +18,8 @@ function Achievment() {
         <div
           data-vc-full-width="true"
           data-vc-full-width-init="true"
-          className="vc_row wpb_row vc_row-fluid vc_custom_1542873226451 vc_row-has-fill wgl-row-animation"
-          style={{
-            left: "-11.2px",
-            boxSizing: "border-box",
-            width: "1002px",
-            paddingLeft: "11.2px",
-            paddingRight: "10.8px",
-            position: "relative",
-          }}>
+          className="achievment-details vc_row wpb_row vc_row-fluid vc_custom_1542873226451 vc_row-has-fill wgl-row-animation"
+          style={{}}>
           <div className="wpb_column vc_column_container vc_col-sm-12 vc_col-lg-offset-3 vc_col-lg-6 vc_col-md-offset-2 vc_col-md-8">
             <div className="vc_column-inner ">
               <div className="wpb_wrapper">
@@ -94,10 +87,10 @@ function Achievment() {
                           <path d="M0,58.4v79.9c0,6.5,3.5,12.6,9.2,15.8l70.5,40.2c5.6,3.2,12.4,3.2,18,0l70.5-40.2c5.7-3.2,9.2-9.3,9.2-15.8V58.4 c0-6.5-3.5-12.6-9.2-15.8L97.7,2.4c-5.6-3.2-12.4-3.2-18,0L9.2,42.5C3.5,45.8,0,51.8,0,58.4z"></path>
                         </svg>
                       </div>
-                      <h4 className="time_line-date">2015</h4>
+                      <h4 className="time_line-date">( 1 )</h4>
                     </div>
                     <AnimationOnScroll
-                      animateIn="animate__fadeInRightBig"
+                      animateIn="animate__fadeInLeftBig"
                       animatePreScroll>
                       <div className="time_line-content">
                         <h5 className="time_line-title">
@@ -134,7 +127,7 @@ function Achievment() {
                           <path d="M0,58.4v79.9c0,6.5,3.5,12.6,9.2,15.8l70.5,40.2c5.6,3.2,12.4,3.2,18,0l70.5-40.2c5.7-3.2,9.2-9.3,9.2-15.8V58.4 c0-6.5-3.5-12.6-9.2-15.8L97.7,2.4c-5.6-3.2-12.4-3.2-18,0L9.2,42.5C3.5,45.8,0,51.8,0,58.4z"></path>
                         </svg>
                       </div>
-                      <h4 className="time_line-date">2018</h4>
+                      <h4 className="time_line-date">( 2 )</h4>
                     </div>
                     <AnimationOnScroll
                       animateIn="animate__fadeInLeftBig"
@@ -142,8 +135,8 @@ function Achievment() {
                       <div className="time_line-content">
                         <h5 className="time_line-title">HackerRank</h5>
                         <div className="time_line-descr">
-                          👉 5-star in JAVA and C++ & DSA.<br></br> Cirtified in
-                          DSA basics and Intermediate
+                          👉 5-star in JAVA and C++ & DSA.<br></br> 👉 Cirtified
+                          in DSA basics and Intermediate
                         </div>
                       </div>
                     </AnimationOnScroll>
@@ -172,10 +165,10 @@ function Achievment() {
                           <path d="M0,58.4v79.9c0,6.5,3.5,12.6,9.2,15.8l70.5,40.2c5.6,3.2,12.4,3.2,18,0l70.5-40.2c5.7-3.2,9.2-9.3,9.2-15.8V58.4 c0-6.5-3.5-12.6-9.2-15.8L97.7,2.4c-5.6-3.2-12.4-3.2-18,0L9.2,42.5C3.5,45.8,0,51.8,0,58.4z"></path>
                         </svg>
                       </div>
-                      <h4 className="time_line-date">2015</h4>
+                      <h4 className="time_line-date">( 3 )</h4>
                     </div>
                     <AnimationOnScroll
-                      animateIn="animate__fadeInRightBig"
+                      animateIn="animate__fadeInLeftBig"
                       animatePreScroll>
                       <div className="time_line-content">
                         <h5 className="time_line-title">CodeChef</h5>
@@ -211,7 +204,7 @@ function Achievment() {
                           <path d="M0,58.4v79.9c0,6.5,3.5,12.6,9.2,15.8l70.5,40.2c5.6,3.2,12.4,3.2,18,0l70.5-40.2c5.7-3.2,9.2-9.3,9.2-15.8V58.4 c0-6.5-3.5-12.6-9.2-15.8L97.7,2.4c-5.6-3.2-12.4-3.2-18,0L9.2,42.5C3.5,45.8,0,51.8,0,58.4z"></path>
                         </svg>
                       </div>
-                      <h4 className="time_line-date">2018</h4>
+                      <h4 className="time_line-date">( 4 )</h4>
                     </div>
                     <AnimationOnScroll
                       animateIn="animate__fadeInLeftBig"

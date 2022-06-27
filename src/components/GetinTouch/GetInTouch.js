@@ -4,26 +4,36 @@ import React from "react";
 import "./GetInTouch.css";
 
 function GetInTouch() {
+
+  
   return (
     <div className="final-section">
       <div></div>
       <div className="middle-section">
         <Typography variant="h4">Get In Touch</Typography>
-
-        <Typography variant="p" sx={{ width: "70%" }} align="center">
+        <Typography variant="p" sx={{ width: "90%" }} align="center">
           my inbox is always open. Whether you have a question or just want to
           say hi, I’ll try my best to get back to you!
         </Typography>
         <div>
-          <Button variant="outlined" sx={{ width: "200px", height: "60px" }}>
-            Say Hello
-          </Button>
+          <a
+            href="https://wa.me/7435894727"
+            style={{ textDecoration: "none" }}
+            target="__blank">
+            <Button variant="outlined" sx={{ width: "200px", height: "60px" }}>
+              Say Hello
+            </Button>
+          </a>
         </div>
       </div>
       <div></div>
-      <Typography variant="p" sx={{ margin: "30px", fontSize: "18px" }}>
+
+      <Typography variant="h6"> Love Yourself 🌟</Typography>
+      <Typography
+        variant="p"
+        sx={{ margin: "30px", fontSize: "0.7rem", color: "gray" }}>
         {" "}
-        Disigned and Built by @Divyesh Vyas
+        Designed and Built by @Divyesh Vyas
       </Typography>
     </div>
   );

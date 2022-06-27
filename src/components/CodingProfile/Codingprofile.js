@@ -10,14 +10,14 @@ function Codingprofile() {
   function handleDelete() {}
   let navigate = useNavigate();
   return (
-    <div>
+    <div className="coding-profile-section">
       <Typography
         variant="h4"
         component="div"
         align="center"
         sx={{
           color: "#fff",
-          margin: "50px",
+          margin: "30px 0px",
         }}>
         Let's Do some code...
       </Typography>
@@ -32,6 +32,7 @@ function Codingprofile() {
             </div>
             <div className="window__title">CodingProfile.cpp</div>
             <Button
+              color="warning"
               variant="contained"
               endIcon={<SendIcon />}
               size="small"

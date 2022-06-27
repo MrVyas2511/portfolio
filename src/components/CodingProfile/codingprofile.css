@@ -9,10 +9,14 @@ ol {
 .chips-section{
     margin: 0px 40px;
 }
+
+.coding-profile-section{
+	min-height: 90vh;
+}
+
 .window {
-	width: 60%;
-	height: 50%;
-	margin: auto;
+	width: 45vw;
+	margin: 50px auto;
 	background-color: #000;
 	box-shadow: 0 0 25px -7px #000;
 }
@@ -87,10 +91,17 @@ ol {
 	color: #517343;
 }
 
+@media only screen and (max-width: 1000px) {
+	.window{
+		font-size: 0.9em;
+		width: 75%;
+	}
+}
+
 @media only screen and (max-width: 601px) {
 	.window {
-		width: 350px;
-		height: 350px;
+		width: 75vw;
+		/* height: 350px;  */
 		font-size: 0.65em;
 	}
 

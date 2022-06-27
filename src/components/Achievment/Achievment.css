@@ -269,6 +269,7 @@
   -moz-transition: 0.4s;
   transition: 0.4s;
 }
+
 .seofy_module_time_line_vertical .time_line-content:before {
   content: "";
   position: absolute;
@@ -589,4 +590,27 @@
     -o-transform: translateX(5px) !important;
     transform: translateX(5px) !important;
   }
+}
+
+.achievment-details{
+  left: "-11.2px";
+  box-sizing: "border-box";
+  padding-left: "11.2px";
+  padding-right: "10.8px";
+  position: "relative";
+}
+/* edit by me */
+
+.time_line-content{
+  min-width: 30vw;
+  
+}
+
+@media only screen and (max-width: 800px) {
+.achievment-details{
+  width: 80vw;
+}
+.time_line-content{
+  max-width: 50vw;
+}
 }

@@ -42,13 +42,13 @@ function App() {
                     <div className="sections">
                       <Things></Things>
                       <Aboutme></Aboutme>
-                      {/* <Education></Education> */}
-                      {/*<Skill></Skill>
+                      <Education></Education>
+                      <Skill></Skill>
                       <Project></Project>
                       <Work></Work>
                       <Achievment></Achievment>
                       <Codingprofile></Codingprofile>
-                      <GetInTouch></GetInTouch> */}
+                      <GetInTouch></GetInTouch>
                     </div>
                   </>
                 }
