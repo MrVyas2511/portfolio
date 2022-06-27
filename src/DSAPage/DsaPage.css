@@ -1,8 +1,6 @@
-
-
 .dsa-profile-section{
     color: gray;
-    margin: 100px 100px;
+    margin: 5% 10%;
 }
 .dsa-profile-section a{
     text-decoration: none;
@@ -14,4 +12,11 @@
 .profile-part{
     padding-left: 10%;
     margin: 50px 0px;
+}
+
+@media only screen and (max-width: 700px) {
+ .dsa-profile-section{
+    margin: 0px;
+    font-size: 0.7em;
+ }
 }

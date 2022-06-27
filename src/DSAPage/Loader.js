@@ -5,7 +5,7 @@ function Loader() {
   return (
     <div
       style={{
-        height: "100vh",
+        height: "90vh",
         margin: "auto",
         alignItems: "center",
         display: "flex",

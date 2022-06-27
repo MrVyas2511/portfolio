@@ -5,15 +5,15 @@ import "./DsaPage.css";
 function Dsaprofile() {
   const obj = [
     {
-      name: "Leetcode",
+      name: "Leetcode - 400+ Problems",
       url: "https://leetcode.com/DivyeshVyas/",
     },
     {
-      name: "CodeChef",
+      name: "CodeChef - 3 ⭐ star ",
       url: "https://www.codechef.com/users/divyesh_vyas25",
     },
     {
-      name: "HackerRank",
+      name: "HackerRank - 5 ⭐ star",
       url: "https://www.hackerrank.com/divyeshvyas?hr_r=1",
     },
     {
@@ -28,7 +28,10 @@ function Dsaprofile() {
 
   return (
     <div className="dsa-profile-section">
-      <Typography> &#60; DSA Profile &#62;</Typography>
+      <Typography variant="h6" color="white">
+        {" "}
+        &#60; DSA Profile &#62;
+      </Typography>
 
       {obj.map((dsa, key) => (
         <div className="profile-part">
@@ -39,13 +42,16 @@ function Dsaprofile() {
           <Typography variant="p" component="p">
             &#60; Link &#62;
             <span>
-              &nbsp; <a href={dsa.url}>{dsa.url}</a> &nbsp;
+              &nbsp; <a href={dsa.url}>Click Me</a> &nbsp;
             </span>
             &#60; /Link &#62;
           </Typography>
         </div>
       ))}
-      <Typography> &#60; DSA Profile &#62;</Typography>
+      <Typography variant="h6" color="white">
+        {" "}
+        &#60; DSA Profile &#62;
+      </Typography>
     </div>
   );
 }
