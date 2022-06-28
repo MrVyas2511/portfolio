@@ -2,6 +2,8 @@ import { Typography, Grid } from "@mui/material";
 import React from "react";
 import "./aboutme.css";
 import mephotu from "./photo.JPG";
+import Photu from "./3d_Photu.png";
+
 function Aboutme() {
   return (
     <div className="about_section">
@@ -37,13 +39,9 @@ function Aboutme() {
           </Typography>
         </Grid>
         <Grid item xs={12} md={5} align="center" order={{ xs: 1, md: 2 }}>
-          <div className="img-border">
-            <img
-              src={mephotu}
-              width="250px"
-              height="200px"
-              className="about-img"></img>
-          </div>
+          {/* <div className="img-border"> */}
+          <img src={Photu} width="70%" className="about-img"></img>
+          {/* </div> */}
         </Grid>
       </Grid>
     </div>

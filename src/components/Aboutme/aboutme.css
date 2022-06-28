@@ -2,10 +2,10 @@
     min-height: 70vh;
 }
 
-.about-img{
+/* .about-img{
     box-shadow: 0 10px 30px -15px #fff;
-}
-.about-img::before{
+} */
+/* .about-img::before{
     content: "";
     display: block;
     position: absolute;
@@ -13,4 +13,4 @@
     
     border-radius: 20px;
 
-}
+} */
