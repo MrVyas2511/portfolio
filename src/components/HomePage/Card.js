@@ -5,10 +5,10 @@ import Tilt from "react-parallax-tilt";
 
 function Card() {
   const str = [
-    "1  class Person {",
+    "1  class Portfolio {",
     "2      constructor() {",
-    "3        this.name = 'Anurag Hazra';",
-    "4        this.traits = ['DESIGN', 'DEV'];",
+    "3        this.name = 'Divyesh Vyas';",
+    "4        this.traits = ['DSA', 'DEV'];",
     "5        this.age = new Date().getFullYear() - 2001;",
     "6      }",
     "7  }",
