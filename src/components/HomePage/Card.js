@@ -4,14 +4,17 @@ import "./homepage.css";
 import Tilt from "react-parallax-tilt";
 
 function Card() {
+  let i = 1;
   const str = [
-    "1  class Portfolio {",
-    "2      constructor() {",
-    "3        this.name = 'Divyesh Vyas';",
-    "4        this.traits = ['DSA', 'DEV'];",
-    "5        this.age = new Date().getFullYear() - 2001;",
-    "6      }",
-    "7  }",
+    "  #include<bits/>stdc++.h>",
+    "  using namespace std;",
+    "  int main() {",
+    "      ",
+    "      . . . cout<<'Divyesh Vyas';",
+    "      ",
+    "      . . . return MyPortfolio();",
+    "      ",
+    "      } ",
   ];
   return (
     <Tilt>
@@ -25,7 +28,7 @@ function Card() {
             sx={{
               color: "#fff",
             }}>
-            {line}
+            {i++} &nbsp; &nbsp; {line}
           </Typography>
         ))}
       </Box>

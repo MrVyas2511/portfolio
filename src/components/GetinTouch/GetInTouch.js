@@ -7,7 +7,7 @@ function GetInTouch() {
 
   
   return (
-    <div className="final-section">
+    <div className="final-section" id="say-hello">
       <div></div>
       <div className="middle-section">
         <Typography variant="h4">Get In Touch</Typography>

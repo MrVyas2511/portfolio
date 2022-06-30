@@ -1,5 +1,6 @@
 import { Button, Typography } from "@mui/material";
 import React from "react";
+import Typewriter from "typewriter-effect";
 
 function Intro() {
   return (
@@ -8,7 +9,13 @@ function Intro() {
         Hello, I'm
       </Typography>
       <Typography component="h1" variant="h3" sx={{ fontSize: "48px" }}>
-        Divyesh Vyas
+        <Typewriter
+          options={{
+            strings: [" Divyesh Vyas ✨"],
+            autoStart: true,
+            loop: true,
+          }}
+        />
       </Typography>
       <Typography component="h1" sx={{ fontSize: "18px", color: "gray" }}>
         <i>Web Developer & CP Enthusiasts</i>

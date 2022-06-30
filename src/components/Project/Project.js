@@ -4,10 +4,10 @@ import ProjectCard from "./ProjectCard";
 import AliceCarousel from "react-alice-carousel";
 import "react-alice-carousel/lib/alice-carousel.css";
 
+ 
 import "./Project.css";
 
 export default function Project() {
-
   const project = [
     {
       name: "Sorting Visualizer",
@@ -53,7 +53,8 @@ export default function Project() {
       description={e.description}
       live={e.live}
       github={e.github}
-      techstack={e.techstack}></ProjectCard>
+      techstack={e.techstack}
+      img={e.img}></ProjectCard>
   ));
   return (
     <div align="center" className="project-section">
