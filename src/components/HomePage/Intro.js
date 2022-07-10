@@ -1,7 +1,7 @@
 import { Button, Typography } from "@mui/material";
 import React from "react";
 import Typewriter from "typewriter-effect";
-
+import resume from "./resume.pdf";
 function Intro() {
   return (
     <div className="intro-section">
@@ -20,16 +20,19 @@ function Intro() {
       <Typography component="h1" sx={{ fontSize: "18px", color: "gray" }}>
         <i>Web Developer & CP Enthusiasts</i>
       </Typography>
-      <Button
-        variant="contained"
-        disableElevation
-        sx={{
-          margin: "30px 0px 20px 0px",
-          padding: "10px 15px ",
-        }}>
-        Download Resume
-      </Button>
 
+      {/* Resume */}
+      <a href={resume} download="Divyesh_vyas_resume.pdf">
+        <Button
+          variant="contained"
+          disableElevation
+          sx={{
+            margin: "30px 0px 20px 0px",
+            padding: "10px 15px ",
+          }}>
+          Download Resume
+        </Button>
+      </a>
       <div className="intro-profiles">
         <a href="https://github.com/MrVyas2511" target="__blank">
           <svg
