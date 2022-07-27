@@ -10,9 +10,9 @@ function Card() {
     "  using namespace std;",
     "  int main() {",
     "      ",
-    "      . . . cout<<'Divyesh Vyas';",
+    "      cout<<'Divyesh Vyas';",
     "      ",
-    "      . . . return MyPortfolio();",
+    "      return MyPortfolio();",
     "      ",
     "      } ",
   ];
@@ -23,12 +23,13 @@ function Card() {
           backgroundColor: "rgb(35, 35, 35)",
         }}
         className="card">
-        {str.map((line) => (
+        {str.map((line, key) => (
           <Typography
             sx={{
-              color: "#fff",
-            }}>
-            {i++} &nbsp; &nbsp; {line}
+              color: "#f6f6f6",
+            }}
+            id={key}>
+            {line}
           </Typography>
         ))}
       </Box>

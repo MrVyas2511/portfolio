@@ -22,7 +22,12 @@ function Intro() {
       </Typography>
 
       {/* Resume */}
-      <a href={resume} download="Divyesh_vyas_resume.pdf">
+      <a
+        href={resume}
+        download="Divyesh_vyas_resume.pdf"
+        style={{
+          textDecoration: "none",
+        }}>
         <Button
           variant="contained"
           disableElevation

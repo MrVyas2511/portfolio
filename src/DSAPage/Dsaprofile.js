@@ -9,7 +9,7 @@ function Dsaprofile() {
       url: "https://leetcode.com/DivyeshVyas/",
     },
     {
-      name: "CodeChef - 3 ⭐ star ",
+      name: "CodeChef - 4 ⭐ star ",
       url: "https://www.codechef.com/users/divyesh_vyas25",
     },
     {
